@@ -1,0 +1,12 @@
+{
+  "label": "",
+  "host": "",
+  "port": 22,
+  "username": "",
+  "identityFile": "",
+  "jumpHost": "",
+  "proxyCommand": "",
+  "repoUrl": "https://github.com/TW199501/gods-eye-view.git",
+  "repoRef": "dev",
+  "projectRoot": ""
+}
